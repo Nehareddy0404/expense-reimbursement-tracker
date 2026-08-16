@@ -205,6 +205,6 @@ npm run test
 ## 📝 Disclosure of AI Tools & Development Assistance
 
 In accordance with the hackathon Code of Conduct:
-- **AI Tool Used**: Antigravity Assistant (Gemini 3.6 Flash model).
+- **AI Tool Used**: Gemini 3.6 Flash model
 - **Contribution**: AI was utilized to draft initial boilerplate setup, assist with SQLite schema definition, generated unit test coverage, and format documentation markdown.
 - **Participant Ownership**: Architecture design, domain modeling, security RBAC rules, UI component layout, error handling, state management, and manual testing were directed, reviewed, and validated end-to-end by the participant.
